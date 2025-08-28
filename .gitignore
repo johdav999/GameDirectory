@@ -1,14 +1,30 @@
-Binaries
-DerivedDataCache
-Intermediate
-Saved
-.vscode
-.vs
+# Unreal basics
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
 *.VC.db
-*.opensdf
-*.opendb
-*.sdf
-*.sln
+*.VC.opendb
+
+# Build artifacts
+*.iobj
+*.ipdb
+*.pdb
+*.obj
+*.log
+*.tlog
+
+# User/IDE
 *.suo
-*.xcodeproj
-*.xcworkspace
+*.user
+*.userprefs
+*.sln.iml
+
+# Platform/Extras caches
+*.apsmeta
+*.DS_Store
+Thumbs.db
+
+# If you generate project files into the folder, keep .sln, .uproject, Config/, Source/
+# Keep Content/ but use LFS for large binary assets (below)
